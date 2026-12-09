@@ -109,7 +109,7 @@ On a donc créé un fichier de test (le code est sur le repo) avec des fausses d
 Voici le tableau de données qu’on a utilisé
 
 
-()
+[](https://github.com/karldiril/sae301-developpement-application/blob/main/Livrables/Livrable10/Image_test/Donnees.png)
 
 
 
