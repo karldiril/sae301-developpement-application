@@ -330,20 +330,82 @@ JOIN PERSONNE p2 ON p2.id_personne = d2.id_personne
 
 Voilà le résultat de quand toutes les jointures sont effectuées, il manque bien évidemment dans cette table toutes les colonnes que nous avons en plus dans nos tables PERSONNE, DISTRIBUTION et OEUVRE. Mais le but était de montrer ce qui se passe dans les colonnes qui nous intéresse. 
 
+Si l’utilisateur avait tapé 2, pour trouver un ou plusieurs acteurs avec deux films. La table finale à la fin des jointures ressemblerait à ça : 
+
+<br>
+
+<div align="center">
+
+| nom_complet | d1.id_oeuvre | o1.titre_principal | d2.id_oeuvre | o2.titre_principal |
+| :---: | :---: | :---: | :---: | :---: |
+
+</div>
+
+<br>
+
+Maintenant que nous avons un tableau qui contient soit deux colonnes nom_complet ou titre_principal nous allons utiliser un WHERE, qui va nous permettre de sélectionner les lignes où apparaissent en même temps les deux acteurs ou les deux films.
+
+Dans notre cas, si l’on lance le script directement :
+
+Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  1
+
+Nom du premier acteur : Paul Polo
+Nom du deuxième acteur : Thomas Dita
+
+L’utilisateur a donc choisi la première requête, celle du tableau que j’ai réalisée plus haut. Grâce à notre WHERE je sélectionne donc dans mon tableau uniquement les lignes dans lesquelles apparaissent en même temps Paul Polo et Thomas Dita. Ce qui nous donne ce tableau.
+
+WHERE LOWER(p1.nom_complet) = LOWER(:'personne1') 
+AND LOWER(p2.nom_complet) = LOWER(:'personne2') 
+
+Ou : (:’personne1’) et (:’personne2’) sont respectivement Paul Polo et Thomas Dita 
+
+<br>
+
+<div align="center">
+
+| titre_principal | d1.id_personne | p1.nom_complet | d2.id_personne | d2.nom_complet |
+| :---: | :---: | :---: | :---: | :---: |
+| L'igloo | p_1 | Paul Polo | p_3 | Thomas Dita |
+| L'igloo | p_3 | Thomas Dita | p_1 | Paul Polo |
+| Star Wars | p_1 | Paul Polo | p_3 | Thomas Dita |
+| Star Wars | p_3 | Thomas Dita | p_1 | Paul Polo |
 
 
+</div>
+
+<br>
 
 
+Une fois le WHERE réalisé, nous sélectionnons la colonne titre_principal avec un DISTINCT et la renommons ensuite en Film_en_commun. Ce qui a pour but de supprimer les titres en doublon. Voici le résultat : 
 
+<br>
 
+<div align="center">
 
+| Films_en_commun |
+| :---: | 
+| L'igloo |
+| Star Wars | 
 
+</div>
 
+<br>
 
+S'il n’y avait pas eu de films en commun entre ces deux acteurs, par exemple si nous avions choisi Paul Polo et Jorge Rock comme acteurs. Le tableau visible à la fin n'aurait contenu aucune ligne pour les films en commun. 
 
+<br>
 
+<div align="center">
 
+| Films_en_commun |
+| :---: | 
+|    |
 
+</div>
+
+<br>
+
+### Test de l'algorithme sur la base de données (STAR)
 
 
 
