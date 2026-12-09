@@ -345,17 +345,17 @@ Si l’utilisateur avait tapé 2, pour trouver un ou plusieurs acteurs avec deux
 
 Maintenant que nous avons un tableau qui contient soit deux colonnes nom_complet ou titre_principal nous allons utiliser un WHERE, qui va nous permettre de sélectionner les lignes où apparaissent en même temps les deux acteurs ou les deux films.
 
-Dans notre cas, si l’on lance le script directement :
-
-Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  1
-
-Nom du premier acteur : Paul Polo
-Nom du deuxième acteur : Thomas Dita
-
+Dans notre cas, si l’on lance le script directement :   
+  
+Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  1   
+  
+Nom du premier acteur : Paul Polo   
+Nom du deuxième acteur : Thomas Dita   
+  
 L’utilisateur a donc choisi la première requête, celle du tableau que j’ai réalisée plus haut. Grâce à notre WHERE je sélectionne donc dans mon tableau uniquement les lignes dans lesquelles apparaissent en même temps Paul Polo et Thomas Dita. Ce qui nous donne ce tableau.
 
-WHERE LOWER(p1.nom_complet) = LOWER(:'personne1') 
-AND LOWER(p2.nom_complet) = LOWER(:'personne2') 
+WHERE LOWER(p1.nom_complet) = LOWER(:'personne1')   
+AND LOWER(p2.nom_complet) = LOWER(:'personne2')   
 
 Ou : (:’personne1’) et (:’personne2’) sont respectivement Paul Polo et Thomas Dita 
 
@@ -407,15 +407,158 @@ S'il n’y avait pas eu de films en commun entre ces deux acteurs, par exemple s
 
 ### Test de l'algorithme sur la base de données (STAR)
 
+Pour ces tests, nous avons limité la base de données aux 15 000 premières lignes de chaque fichier.
+
+<ins>**TEST 1 :** </ins>
+
+Pour ce faire, nous avons commencé avec ces deux personnes, Lionel Barrymore et Lillian Gish.
+
+Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  1
+
+Nom du premier acteur : Lionel Barrymore  
+Nom du deuxième acteur : Lillian Gish   
 
 
+La table que nous voyons à la fin contient ces films : 
 
 
+<br>
+
+<div align="center">
+
+| Films_en_commun |
+| :---: | 
+| A Cry for Help |
+| Gold and Glitter |
+| The Burglar's Dilemma |
+| The New York Hat |
+
+</div>
+
+<br>
+
+Et quand nous testons l’inverse avec deux films que ces personnes ont en commun, nous retrouvons bien.  
+
+Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  2  
+
+Titre du premier film : A Cry for Help  
+Titre du deuxième film : The Burglar's Dilemma  
+
+<br>
+
+<div align="center">
+
+| Personnes_en_commun |
+| :---: | 
+| D.W. Griffith |
+| G.W. Bitzer |
+| Harry Carey |
+| Lillian Gish |
+| Lionel Barrymore  |
+
+</div>
+
+<br>
 
 
+Nous retrouvons donc bien Lionel Barrymore et Lillian Gish en plus de D.W. Griffith, G.W. Bitzer et Harry Carey.
+
+<ins>**TEST 2 :** </ins>
 
 
+Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  1  
+
+Nom du premier acteur : Lionel Barrymore   
+Nom du deuxième acteur : Harry Carey  
+
+Résultat attendu :   
+
+<br>
+
+<div align="center">
+
+| Films_en_commun |
+| :---: | 
+| A Cry for Help |
+| Brutality |
+| Friends |
+| Gold and Glitter |
+| Heredity |
+| My Hero |
+| The Burglar's Dilemma |
+| The Informer |
+| The One She Loved |
+| The Painted Lady |
+
+</div>
+
+<br>
+
+<ins>**TEST 3 :** </ins>
+
+Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  2   
+
+Titre du premier film : Her First Adventure   
+Titre du deuxième film : Old Isaacs, the Pawnbroker   
 
 
+Résultat attendu :  
 
 
+<br>
+
+<div align="center">
+
+| Personnes_en_commun |
+| :---: | 
+| D.W. Griffith |
+| G.W. Bitzer |
+
+</div>
+
+<br>
+
+<ins>**TEST 4 :** </ins>
+
+Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  2  
+
+Titre du premier film : Rescued from an Eagle's Nest   
+Titre du deuxième film : Her First Adventure   
+
+Résultat attendu :   
+
+
+<br>
+
+<div align="center">
+
+| Personnes_en_commun |
+| :---: | 
+| D.W. Griffith |
+
+</div>
+
+<br>
+
+<ins>**TEST 5 :** </ins>
+
+Que souhaitez-vous rechercher (1=Films / 2=Personnes) :  1
+
+Nom du premier acteur : D.W. Griffith
+Nom du deuxième acteur : Mack Sennett
+
+Résultat attendu : 
+
+<br>
+
+<div align="center">
+
+| Personnes_en_commun |
+| :---: | 
+| |
+
+</div>
+
+<br>
+
+Rien dans la colonne il y a deux raison : un manque de donnée ou il n’ont pas fait de film ensemble
