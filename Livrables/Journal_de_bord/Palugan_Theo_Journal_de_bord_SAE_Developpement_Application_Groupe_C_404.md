@@ -91,3 +91,10 @@ Test du script de création de la base de données, puis de son enrichissement a
 ### Individuel :  
 
 Test de toutes les versions des différents scripts et vérification de leur compatibilité entre eux. Étant le seul à disposer d'une distribution Linux à ce moment-là, je me suis chargé de réaliser l'ensemble des tests. J'ai également commenté les différents scripts réalisés.
+
+## 13-Livrables 10 (08-09 Décembre 2026) :  
+
+### Individuel :  
+
+Création de l'algorithme pour trouver des films ou personnes en commun et rédaction de la partie 2 du rapport pour le livrable 10, j'ai également ajouté des informations à mon journal de bord et j'ai fait le markdown du livrable 10 sur GitHub.
+
