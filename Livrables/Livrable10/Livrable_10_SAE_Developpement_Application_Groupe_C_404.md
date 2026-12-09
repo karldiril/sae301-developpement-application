@@ -108,14 +108,29 @@ On a donc créé un fichier de test (le code est sur le repo) avec des fausses d
 
 Voici le tableau de données qu’on a utilisé
 
+<div align="center">
 
-[](https://github.com/karldiril/sae301-developpement-application/blob/main/Livrables/Livrable10/Image_test/Donnees.png)
+![Diagramme de Gantt](Image_test/Donnees.png)  
+
+</div>
+
+Pour le premier résultat, on a choisi comme entrée le prénom “Jean” qui est sensé donné dans un ordre croissant de score et un ordre alphabétique ensuite au moins : 
+
+1. Jean Dujardin
+2. Jean Reno
+3. Jean-Luc Godard
 
 
+et le résultat est bien fidèle à l’algorithme : 
+
+<div align="center">
+
+![Diagramme de Gantt](Image_test/Resultat.png)  
+
+</div>
 
 
-
-
+Ensuite on a juste à piocher selon les besoins un nombre limité de résultats, par exemple les 5 ou 10 premiers pour éviter de polluer l’UI.
 
 
 
