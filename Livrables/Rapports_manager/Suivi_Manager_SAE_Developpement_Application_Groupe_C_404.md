@@ -139,3 +139,193 @@ De plus, la communication avec les enseignants n’est pas forcément pratique v
 Malgré ces problèmes dus aux manifestations, notre équipe a réellement su tirer parti du temps qu’elle possédait avec une bonne coordination, méthode de travail et communication, ce qui a facilité la réalisation des différents livrables durant cette période. J’en garde une bonne expérience, qui aura été enrichissante et amusante.  
 
 
+
+# Manager - 3 : Karl Diril
+
+Manager du 19/10/2026 au 1/11/2026.
+
+## Objectifs :
+
+### Livrable 
+
+### Livrable 9 : 
+
+- Recherche de personnes qui vont potentiellement utiliser notre site et comment ils l’utiliseront
+- Création des personas
+
+
+## Répartition du travail et avancement : 
+
+
+| Tâches | Date début | Date Fin | Responsable | Avancement | Correspond aux attentes | Difficulté rencontrée |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Analyse de la bases de données fournies | 29/10/2026 | 1/11/2026 | Lucas CHEN / Theo PALUGAN / Manase SAMUEL DIAKOLO / Karl DIRIL | Terminé | Oui | |
+
+
+## Évaluation individuelle de la tâche (livrable 9) : 
+
+L’objectif de ce livrable était d’identifier et créer des différents profils d’utilisateurs susceptibles d’utiliser notre application, afin d’adapter nos choix niveau UX par exemple à leurs besoins.
+
+Durant ce livrable, nous avons cherché à définir des profils représentatifs des personnes pouvant consulter ces informations. C’est pourquoi nous avons commencé par interroger notre entourage sur les potentielles utilisations d’une telle plateforme et sur leurs manière de faire des recherche.
+
+Ensuite nous avons conçu différentes personas en veillant à ce qu’ils soient le plus variés et complémentaires possible (étudiant, passionné de cinéma, personne âgé ou encore professionnel), tout en prenant en compte les contraintes d’accessibilité liées à l’âge ou aux habitudes de navigation de chacun. Pour chaque profils nous avons détaillés leurs objectifs, leurs frustrations face aux outils existants ainsi que leurs scénarios d’utilisation (recherche avec un titre, exploration par filmographie ou recherche de liens entre acteurs et oeuvres).
+
+La principale difficulté lors de la réalisation de ce livrable a été de trouver un équilibre entre des profils pour couvrir le plus large public, avec des besoins qui restent réalistes.
+
+Les objectifs à atteindre pour ce livrable ont donc été remplis, car nous avons produit des fiches complètes et pertinentes.
+
+---
+
+## Synthèse période manager : 
+
+Cette période en tant que manager m’a permis de prendre le relais de Théo et de piloter la réalisation du livrable dédié aux personas.  
+
+Concernant l’organisation sur cette période de manager, j’ai fait le choix de ne pas faire de diagramme de Gantt sur cette période. En effet, le travail durant cette période s’est concentré sur une tâche réalisé en seulement 2 jours, un diagramme n’est donc pas très pertinent selon moi. J’ai donc choisi de répartir directement sur le tas.  
+
+
+
+# Manager - 3 : Lucas Chen
+
+Manager du 2/11/2026 au 15/11/2026.
+
+## Objectifs :
+
+### Livrable 5 : 
+
+- Analyse de la base de données fournies
+- Création de schémas SQL
+- Scripts shells de récupération des données
+- Graphique UML
+- Indicateurs de performances
+
+### Livrable 6 : 
+
+- Présentation de sources secondaires pouvant servir au projet
+
+### Livrable 7 : 
+
+- Remplissage des rapports individuels sur GitHub
+
+
+## Diagramme de Gantt (2/11/2026 au 15/11/2026): 
+
+Flèche complète = séquentielle  
+Flèche en pointillés = parallèle  
+Les jalons : (Bleu)  
+Dépendances critiques : (Rouge)  
+
+![Diagramme de Gantt](Diagramme_Gantt/Diagramme_Gant_du_02_au15.png)  
+
+Image disponible sur le Github avec une meilleur qualité : [Github](https://github.com/karldiril/sae301-developpement-application/blob/main/Livrables/Rapports_manager/Diagramme_Gantt/Diagramme_Gant_du_02_au15.png)
+
+## Répartition du travail et avancement : 
+
+
+| Tâches | Date début | Date Fin | Responsable | Avancement | Correspond aux attentes | Difficulté rencontrée |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Analyse de la bases de données fournies | 11/10/2026 | 11/10/2026 | Lucas CHEN / Theo PALUGAN / Manase SAMUEL DIAKOLO | Terminé | Oui | |
+| Graphique UML | 11/11/2026 | 11/11/2026 | Karl DIRIL | Terminé | Oui | |
+| Schéma relationnel | 11/10/2026 | 11/11/2026 | Lucas CHEN / Karl DIRIL | Terminé | Oui | |
+| Recherche de sources secondaires | 11/11/2026 | 11/11/2026 | Manase SAMUEL DIAKOLO | Terminé | Oui | |
+| Création du script de création de table et de copie des données | 14/11/2026 | 15/11/2026 | Toute l’équipe | Terminé | Oui | |
+| Indicateur de performance | 14/11/2026 | 14/11/2026 | Lucas Chen / Karl DIRIL | Terminé | Oui | |
+| Création du script shell | 14/11/2026 | 14/11/2026 | Toute l’équipe | Terminé | Oui | |
+
+
+## Évaluation individuelle des tâches : 
+
+###  <ins> Livrable 5 :</ins>
+
+Ce livrable est le plus gros à rendre durant ces 2 dernières semaines, dans ce livrable le but est donc tout d’abord de comprendre les données d’IMDb, les différentes colonnes, les lignes et comment elles pouvaient être exploitables.
+
+Par la suite, nous avons réfléchi aux différentes tables nécessaires pour notre projet et donc à la cohérence de nos tables et des différentes associations, nous avons donc créé le schéma relationnel après nous être mis d'accord sur les tables,
+
+Puis après nous avons réalisé le graphique UML de notre base de données pendant qu’une autre partie groupe cherchait des sources secondaires utiles au projet.
+
+Ensuite nous avons donc tout d’abord écrit et réalisé le script de création des tables temporaires servant à stocker les données brut des fichiers dans un premier temps puis les tables principales qui vont contenir les vraies données triées et réparties sur les bonnes colonnes.  
+Puis nous avons créé le script python permettant de transférer les données des tables vers les tables principales en y ajoutant dans le script python les indicateurs de performances permettant de savoir en combien de temps les données peuvent être copiées
+
+Enfin nous avons réalisé le script shell, pour que la répétition d’une période de temps donnée, le script permettait donc de mettre à jour les données de notre application.
+
+###  <ins> Livrable 6 :</ins>
+
+Ce livrable a pour but de mettre en place des sources qui nous permettront d'améliorer notre application dans plusieurs aspects comme visuelle ou chiffré.
+
+Nous avons donc pris les affiches des œuvres, les synopsis, les budgets et recettes de chaque œuvre.
+
+---
+
+## Synthèse période manager : 
+
+Durant cette période en tant que manager, j’ai pris de nombreuses initiatives notamment sur la gestion du temps et par quelle livrable commencé.  
+
+Nous avons pas eu de problème en particulier, la communication et le travail en équipe a été très bonne.Toute l’équipe a pu travailler sans pour autant être en retard sur les travaux à côté.  
+
+
+
+# Manager - 5 : Théo PALUGAN
+
+Manager du 5/10/2026 au 18/10/2026.
+
+## Objectifs :
+
+### Livrable 10 : 
+
+- Choix de l’implémentation SQL ou PHP pour chaque algorithme.
+- Création de l'algorithme 1 (Recherche approximative).
+- Création de l'algorithme 2 (Trouver des films ou personnes en commun).
+- Faire des requêtes de test.
+- Rapport sur le fonctionnement des algorithmes.
+
+### Livrable 11 : 
+
+- Choix du logiciel (Figma, Balsamiq ou Penpot).
+- Les tâches à effectuer, user stories et scénarios déjà fait a utilisé (livrable 9).
+- Réaliser différentes fonctionnalités principales.
+- Ajouter les fonctionnalités secondaires.
+- Faire le design.
+- Tester la maquette.
+
+
+## Diagramme de Gantt (30/11/2026 au 13/12/2026): 
+
+Flèche complète = séquentielle  
+Flèche en pointillés = parallèle  
+Les jalons : (Bleu)  
+Dépendances critiques : (Rouge)  
+
+![Diagramme de Gantt](Diagramme_Gantt/Diagramme_Gant_du_30_au13.png)  
+
+Image disponible sur le Github avec une meilleur qualité : [Github](https://github.com/karldiril/sae301-developpement-application/blob/main/Livrables/Rapports_manager/Diagramme_Gantt/Diagramme_Gant_du_30_au13.png)
+
+## Répartition du travail et avancement : 
+
+
+| Tâches | Date début | Date Fin | Responsable | Avancement | Correspond aux attentes | Difficulté rencontrée |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Choix de l’implémentation SQL ou PHP pour chaque algorithme. | 07/12/2026 | 07/12/2026 | Toute l’équipe | Terminé | Oui | |
+| Création de l'algorithme 1 (Recherche approximative). | 07/12/2026 | 09/12/2026 | Lucas CHEN / Karl DIRIL | En cours | | |
+| Création de l'algorithme 2 (Trouver des films ou personnes en commun). | 07/12/2026 | 08/12/2026 | Manase SAMUEL DIAKOLO / Théo PALUGAN | Terminé | Oui | |
+| Faire des requêtes de test. | 09/12/2026 | 09/12/2026 | Toute l’équipe | En cours | | |
+| Rapport sur le fonctionnement des algorithmes. | 09/12/2026 | 09/12/2026 | Toute l’équipe | En cours | | |
+| Choix du logiciel (Figma, Balsamiq ou Penpot). | 09/12/2026 | 09/12/2026 | Toute l’équipe | Terminé | Oui | |
+| Réaliser différentes fonctionnalités principales. | 10/12/2026 | 11/12/2026 | Toute l’équipe | En cours | | |
+| Ajouter les fonctionnalités secondaires. | 12/12/2026 | 12/12/2026 | Toute l’équipe | En cours | | |
+| Faire le design. | 12/12/2026 | 12/12/2026 | Toute l’équipe | En cours | | |
+| Tester la maquette. | 13/12/2026 | 13/12/2026 | Toute l’équipe | En cours | | |
+
+
+## Évaluation individuelle des tâches : 
+
+###  <ins> Livrable 10 :</ins>
+
+
+
+###  <ins> Livrable 11 :</ins>
+
+
+
+---
+
+## Synthèse période manager : 
+
