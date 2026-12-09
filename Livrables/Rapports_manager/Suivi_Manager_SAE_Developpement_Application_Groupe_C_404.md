@@ -138,7 +138,7 @@ De plus, la communication avec les enseignants n’est pas forcément pratique v
 
 Malgré ces problèmes dus aux manifestations, notre équipe a réellement su tirer parti du temps qu’elle possédait avec une bonne coordination, méthode de travail et communication, ce qui a facilité la réalisation des différents livrables durant cette période. J’en garde une bonne expérience, qui aura été enrichissante et amusante.  
 
-
+<br>
 
 # Manager - 3 : Karl Diril
 
@@ -182,7 +182,7 @@ Cette période en tant que manager m’a permis de prendre le relais de Théo et
 
 Concernant l’organisation sur cette période de manager, j’ai fait le choix de ne pas faire de diagramme de Gantt sur cette période. En effet, le travail durant cette période s’est concentré sur une tâche réalisé en seulement 2 jours, un diagramme n’est donc pas très pertinent selon moi. J’ai donc choisi de répartir directement sur le tas.  
 
-
+<br>
 
 # Manager - 3 : Lucas Chen
 
@@ -261,7 +261,7 @@ Durant cette période en tant que manager, j’ai pris de nombreuses initiatives
 
 Nous avons pas eu de problème en particulier, la communication et le travail en équipe a été très bonne.Toute l’équipe a pu travailler sans pour autant être en retard sur les travaux à côté.  
 
-
+<br>
 
 # Manager - 5 : Théo PALUGAN
 
@@ -304,10 +304,10 @@ Image disponible sur le Github avec une meilleur qualité : [Github](https://git
 | Tâches | Date début | Date Fin | Responsable | Avancement | Correspond aux attentes | Difficulté rencontrée |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Choix de l’implémentation SQL ou PHP pour chaque algorithme. | 07/12/2026 | 07/12/2026 | Toute l’équipe | Terminé | Oui | |
-| Création de l'algorithme 1 (Recherche approximative). | 07/12/2026 | 09/12/2026 | Lucas CHEN / Karl DIRIL | En cours | | |
+| Création de l'algorithme 1 (Recherche approximative). | 07/12/2026 | 09/12/2026 | Lucas CHEN / Karl DIRIL | Terminé | Oui | |
 | Création de l'algorithme 2 (Trouver des films ou personnes en commun). | 07/12/2026 | 08/12/2026 | Manase SAMUEL DIAKOLO / Théo PALUGAN | Terminé | Oui | |
-| Faire des requêtes de test. | 09/12/2026 | 09/12/2026 | Toute l’équipe | En cours | | |
-| Rapport sur le fonctionnement des algorithmes. | 09/12/2026 | 09/12/2026 | Toute l’équipe | En cours | | |
+| Faire des requêtes de test. | 09/12/2026 | 09/12/2026 | Toute l’équipe | Terminé | Oui | |
+| Rapport sur le fonctionnement des algorithmes. | 09/12/2026 | 09/12/2026 | Toute l’équipe | Terminé | Oui | |
 | Choix du logiciel (Figma, Balsamiq ou Penpot). | 09/12/2026 | 09/12/2026 | Toute l’équipe | Terminé | Oui | |
 | Réaliser différentes fonctionnalités principales. | 10/12/2026 | 11/12/2026 | Toute l’équipe | En cours | | |
 | Ajouter les fonctionnalités secondaires. | 12/12/2026 | 12/12/2026 | Toute l’équipe | En cours | | |
