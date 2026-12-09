@@ -133,6 +133,222 @@ et le résultat est bien fidèle à l’algorithme :
 Ensuite on a juste à piocher selon les besoins un nombre limité de résultats, par exemple les 5 ou 10 premiers pour éviter de polluer l’UI.
 
 
+<br>
+
+## 2 - Trouver des films ou personnes en commun
+
+Pour cet algorithme, nous avons choisi une implémentation SQL avec des commandes psql pour le moment, en attendant que l’application soit créée. 
+
+Pour ce faire nous avons utilisé des commandes psql comme \prompt, \if, \else, \echo,  \endif et \gset. Cela fonctionne, car nous utilisons PostgreSQL et que notre futur serveur l’utilisera sûrement. De plus, les commandes \prompt seront normalement remplacées par des formulaire HTML et les commandes \if par des condition en PHP.
+
+Le début de l'algorithmes demande à l'utilisateur s’il veut savoir si deux acteurs ont joué dans un ou plusieurs films en commun (choix 1) ou si deux films contiennent un ou plusieurs acteurs en commun (choix 2), l’utilisateur entre donc soit 1 pour connaîtres les films en commun, soit 2 pour connaître les acteurs en commun. 
+
+Si l'utilisateur ne sélectionne aucune de ces deux options, nous affichons un message indiquant que le choix est invalide. Si le choix est valide, nous l'enregistrons dans la variable choix que l’on transforme en booléen pour les \if, ce qui nous permet de d’aller dans la bonne branche de l'algorithme. 
+
+La commande \gset nous permet de stocker des valeurs dans des variables, et les “:” nous permettent d’accéder aux valeurs contenus dans ces variables.
+
+En fonction du choix du l'utilisateur, l'algorithme va lui proposer de saisir soit le nom de deux acteurs, soit le nom de deux films, afin de trouver respectivement des films en commun ou des acteurs en commun.
+
+Les deux requêtes reposent exactement sur le même principe. Les seules différences entre les deux concernent les tables que l’on interroge, c’est pourquoi je ne vais détailler que l’exemple de la première requête, mais je préciserais à chaque fois les différences entre les deux requêtes. 
+
+Pour la première requête nous recherchons les films dans lesquels deux personnes ont pu jouer en commun. Pour ce faire, nous sélectionnons de manière unique chaque titre qui apparaît à la fin de la requête et on renomme cette colonnes Films_en_commun. Nous commençons donc par la table OEUVRE qui contient le nom des différents films et leurs id à laquelle nous allons ajouter deux fois la tables DISTRIBUTION qui associe un id_oeuvre a un id_personne. Pour ensuite ajouter deux fois la table PERSONNE qui associe un nom et prénom à un id.
+
+
+Je sais que dit comme ça, ça n'a peut-être pas de sens, mais le but de faire ça est d’obtenir un tableau qui ressemble à ça (cette table est simplifiée car il y a plus de colonnes dans les différentes tables utilisées). 
+
+<br>
+<br>
+
+<div align="center">
+
+| titre_principal | d1.id_personne | p1.nom_complet | d2.id_personne | p2.nom_complet |
+| :---: | :---: | :---: | :---: | :---: |
+
+
+</div>
+
+<br>
+Voici un exemple de ce qui est concrètement réalisé par la requête : je vais utiliser des tables avec des noms inventés et des films inventés juste pour être compris car c’est exactement le même système qui est fait sur nos vraies tables. 
+
+#### Table PERSONNE : 
+
+<br>
+
+<div align="center">
+
+| id_personne | nom_complet |
+| :---: | :---: |
+| p_1 | Paul Polo |
+| p_2 | Jorge Rock |
+| p_3 | Thomas Dita |
+
+</div>
+
+#### Table OEUVRE : 
+
+<div align="center">
+
+| id_oeuvre | titre_principal |
+| :---: | :---: |
+| f_1 | L'igloo |
+| f_2 | Star Wars |
+| f_3 | Ring |
+
+</div>
+
+<br>
+
+La table DISTRIBUTION va nous permettre de faire le lien entre ces deux tables en créant un lien entre ces tables avec l’association d’un *id_film* à un *id_personne*.
+
+#### Table DISTRIBUTION : 
+
+<div align="center">
+
+| id_oeuvre | id_personne |
+| :---: | :---: |
+| f_1 | p_1 |
+| f_1 | p_3 |
+| f_2 | p_1 |
+| f_2 | p_2 |
+| f_2 | p_3 |
+| f_3 | p_2 |
+
+</div>
+
+<br>
+
+Donc lors de la première jointure, la table finale ressemblera à ça :  
+
+JOIN DISTRIBUTION d1 ON d1.id_oeuvre = o.id_oeuvre 
+
+<br>
+
+<div align="center">
+
+| id_oeuvre | titre_principal | d1.id_personne |
+| :---: | :---: | :---: |
+| f_1 | L'igloo | p_1 |
+| f_1 | L'igloo | p_3 |
+| f_2 | Star Wars | p_1 |
+| f_2 | Star Wars | p_2 |
+| f_2 | Star Wars | p_3 |
+| f_3 | Ring | p_2 |
+
+</div>
+
+<br>
+
+Lors de la deuxième jointure, la table finale ressemblera à ça :
+
+
+JOIN DISTRIBUTION d2 ON d2.id_oeuvre = o.id_oeuvre 
+
+<br>
+
+<div align="center">
+
+| id_oeuvre | titre_principal | d1.id_personne | d2.id_personne |
+| :---: | :---: | :---: | :---: |
+| f_1 | L'igloo | p_1 | p_1 |
+| f_1 | L'igloo | p_1 | p_3 |
+| f_1 | L'igloo | p_3 | p_1 |
+| f_1 | L'igloo | p_3 | p_3 |
+| f_2 | Star Wars | p_1 | p_1 |
+| f_2 | Star Wars | p_1 | p_2 |
+| f_2 | Star Wars | p_1 | p_3 |
+| f_2 | Star Wars | p_2 | p_1 |
+| f_2 | Star Wars | p_2 | p_2 |
+| f_2 | Star Wars | p_2 | p_3 |
+| f_2 | Star Wars | p_3 | p_1 |
+| f_2 | Star Wars | p_3 | p_2 |
+| f_2 | Star Wars | p_3 | p_3 |
+| f_3 | Ring | p_2 | p_2 |
+
+</div>
+
+<br>
+
+Pour la troisième jointure, la table finale ressemblera à ça (j’ai enlevé la colonne id_oeuvre pour la lisibilité mais elle est toujours présente) :
+
+
+JOIN PERSONNE p1 ON p1.id_personne = d1.id_personne  
+
+<br>
+
+<div align="center">
+
+| titre_principal | d1.id_personne | p1.nom_complet | d2.id_personne |
+| :---: | :---: | :---: | :---: |
+| L'igloo | p_1 | Paul Polo | p_1 |
+| L'igloo | p_1 | Paul Polo | p_3 |
+| L'igloo | p_3 | Thomas Dita | p_1 |
+| L'igloo | p_3 | Thomas Dita | p_3 |
+| Star Wars | p_1 | Paul Polo | p_1 |
+| Star Wars | p_1 | Paul Polo | p_2 |
+| Star Wars | p_1 | Paul Polo | p_3 |
+| Star Wars | p_2 | Jorge Rock | p_1 |
+| Star Wars | p_2 | Jorge Rock | p_2 |
+| Star Wars | p_2 | Jorge Rock | p_3 |
+| Star Wars | p_3 | Thomas Dita | p_1 |
+| Star Wars | p_3 | Thomas Dita | p_2 |
+| Star Wars | p_3 | Thomas Dita | p_3 |
+| Ring | p_2 | Jorge Rock | p_2 |
+
+</div>
+
+<br>
+
+Et pour la dernière jointure, la table finale ressemblera à ça :
+
+JOIN PERSONNE p2 ON p2.id_personne = d2.id_personne 
+
+<br>
+
+<div align="center">
+
+| titre_principal | d1.id_personne | p1.nom_complet | d2.id_personne | d2.nom_complet |
+| :---: | :---: | :---: | :---: | :---: |
+| L'igloo | p_1 | Paul Polo | p_1 | Paul Polo |
+| L'igloo | p_1 | Paul Polo | p_3 | Thomas Dita |
+| L'igloo | p_3 | Thomas Dita | p_1 | Paul Polo |
+| L'igloo | p_3 | Thomas Dita | p_3 | Thomas Dita |
+| Star Wars | p_1 | Paul Polo | p_1 | Paul Polo |
+| Star Wars | p_1 | Paul Polo | p_2 | Jorge Rock |
+| Star Wars | p_1 | Paul Polo | p_3 | Thomas Dita |
+| Star Wars | p_2 | Jorge Rock | p_1 | Paul Polo |
+| Star Wars | p_2 | Jorge Rock | p_2 | Jorge Rock |
+| Star Wars | p_2 | Jorge Rock | p_3 | Thomas Dita |
+| Star Wars | p_3 | Thomas Dita | p_1 | Paul Polo |
+| Star Wars | p_3 | Thomas Dita | p_2 | Jorge Rock |
+| Star Wars | p_3 | Thomas Dita | p_3 | Thomas Dita |
+| Ring | p_2 | Jorge Rock | p_2 | Jorge Rock |
+
+</div>
+
+<br>
+
+
+Voilà le résultat de quand toutes les jointures sont effectuées, il manque bien évidemment dans cette table toutes les colonnes que nous avons en plus dans nos tables PERSONNE, DISTRIBUTION et OEUVRE. Mais le but était de montrer ce qui se passe dans les colonnes qui nous intéresse. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
