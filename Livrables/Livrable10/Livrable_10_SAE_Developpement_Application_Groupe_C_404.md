@@ -409,6 +409,8 @@ S'il n’y avait pas eu de films en commun entre ces deux acteurs, par exemple s
 
 Pour ces tests, nous avons limité la base de données aux 15 000 premières lignes de chaque fichier.
 
+<br>
+
 <ins>**TEST 1 :** </ins>
 
 Pour ce faire, nous avons commencé avec ces deux personnes, Lionel Barrymore et Lillian Gish.
@@ -462,6 +464,8 @@ Titre du deuxième film : The Burglar's Dilemma
 
 
 Nous retrouvons donc bien Lionel Barrymore et Lillian Gish en plus de D.W. Griffith, G.W. Bitzer et Harry Carey.
+
+<br>
 
 <ins>**TEST 2 :** </ins>
 
