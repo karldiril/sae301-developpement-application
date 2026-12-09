@@ -304,8 +304,8 @@ Image disponible sur le Github avec une meilleur qualité : [Github](https://git
 | Tâches | Date début | Date Fin | Responsable | Avancement | Correspond aux attentes | Difficulté rencontrée |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Choix de l’implémentation SQL ou PHP pour chaque algorithme. | 07/12/2026 | 07/12/2026 | Toute l’équipe | Terminé | Oui | |
-| Création de l'algorithme 1 (Recherche approximative). | 07/12/2026 | 09/12/2026 | Lucas CHEN / Karl DIRIL | Terminé | Oui | |
-| Création de l'algorithme 2 (Trouver des films ou personnes en commun). | 07/12/2026 | 08/12/2026 | Manase SAMUEL DIAKOLO / Théo PALUGAN | Terminé | Oui | |
+| Création de l'algorithme 1 (Recherche approximative). | 07/12/2026 | 09/12/2026 | Lucas CHEN / Karl DIRIL | Terminé | Oui | Trouvé la logique pour le code |
+| Création de l'algorithme 2 (Trouver des films ou personnes en commun). | 07/12/2026 | 08/12/2026 | Manase SAMUEL DIAKOLO / Théo PALUGAN | Terminé | Oui | Trouvé la logique pour le code |
 | Faire des requêtes de test. | 09/12/2026 | 09/12/2026 | Toute l’équipe | Terminé | Oui | |
 | Rapport sur le fonctionnement des algorithmes. | 09/12/2026 | 09/12/2026 | Toute l’équipe | Terminé | Oui | |
 | Choix du logiciel (Figma, Balsamiq ou Penpot). | 09/12/2026 | 09/12/2026 | Toute l’équipe | Terminé | Oui | |
@@ -318,6 +318,17 @@ Image disponible sur le Github avec une meilleur qualité : [Github](https://git
 ## Évaluation individuelle des tâches : 
 
 ###  <ins> Livrable 10 :</ins>
+
+Pour ce dixième livrable, nous avons respecté les objectifs attendus et demandés avec la création et la rédaction d’un rapport concernant les deux algorithmes demandés.
+
+
+Pour ce faire, nous nous sommes réparties en 2 équipes, chacune travaillant sur 1 algorithme. Karl et Lucas se sont occupés du premier algorithme et Manase et moi nous sommes occupés du deuxième.
+
+Le premier consistait en la réalisation d'algorithmes permettant de faire des recherches approximatives avec, par exemple, un nom. Nous avons donc réalisé un algorithme en PHP, qui crée un score à chaque prénom d'une liste pour trouver le ou les prénoms qui sont les plus proches du prénom recherché.
+
+Le second se concentrait sur le fait de trouver des acteurs ou films en commun en fonction de deux films ou deux acteurs. Nous l’avons réalisé en SQL avec des commandes psql. Au début de l'algorithme, nous demandons ce que la personne cherche. En fonction, l’utilisateur rentre soit deux noms complets d'acteurs ou de films et l'algorithme lui affiche si un acteur a joué dans ces deux films ou si deux acteurs ont joué dans un même film. Pour ce faire, nous utilisons des jointures SQL et des conditions WHERE pour analyser les tables.
+
+Les objectifs à atteindre pour le livrable 10 ont tous été atteints car nous avons correctement réalisé les deux algorithmes, les différents tests et le rapport sur le fonctionnement qui ont été demandés.
 
 
 
