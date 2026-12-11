@@ -43,6 +43,32 @@ Recherche et sélection des versions de logiciels.
 J'ai simplement effectué une relecture de ce qui a été fait par mes camarades.
 
 
+### - Livrable 9 : Création de personas (29 Octobre 2026)
+
+### Individuel :  
+
+Création de deux personas
+
+
+
+### - Livrable 5 : Analyse de la base de données (13 Novembre 2026)
+
+### Individuel :  
+
+Création du schéma SQL avec looping et création du script de la base de données et du script d'insertion des données en python avec psycopg2
+
+
+
+### - Livrable 10 : Rapport sur les deux algorithmes (08-09 Décembre 2026)
+
+### Individuel :  
+
+Création du rapport sur le premier algorithme sur la distance de Levenshtein et création du code pour tester l'algorithme.
+
+### Collectif : 
+
+Création du programme sur l'algorithme en PHP. 
+
 
 
 
