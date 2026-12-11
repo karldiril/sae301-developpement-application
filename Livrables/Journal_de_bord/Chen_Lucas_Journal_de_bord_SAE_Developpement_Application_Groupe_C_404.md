@@ -54,4 +54,16 @@ Relecture du contenue du livrable 5 et ajout/modifications du contenue écrit.
 
 Création de mes personnas selon des situations différentes avec des cas différents.
 
+## 9-Livrable 10 (7/9/11 Decembre 2026) :  
+
+### Individuel :  
+
+Explication de l'algorithme de recherche approximative, et création du code de l'algorithme en PHP
+
+Création de la maquette de l'application
+
+### Collective : 
+
+Relecture et réécriture du livrable 10.
+
 
