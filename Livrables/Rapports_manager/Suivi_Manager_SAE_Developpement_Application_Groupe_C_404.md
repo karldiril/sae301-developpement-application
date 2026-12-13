@@ -334,9 +334,26 @@ Les objectifs à atteindre pour le livrable 10 ont tous été atteints car nous 
 
 ###  <ins> Livrable 11 :</ins>
 
+Pour ce onzième livrable, l'objectif a été réalisé : nous avons créé une maquette qui répond aux problématiques de nos personas et à leur user story correspondante. Ainsi qu’un cahier des spécifications qui contient toutes les fonctionnalités de notre maquette et ce que nous voudrions réaliser lors de la création de la véritable application.
+
+La maquette a été réalisée en équipe, malgré le fait que l'organisation a été plutôt compliquée. Dû à des problèmes d'emploi du temps de toute l’équipe. Et malgré le fait que la communication a également fait défaut car nous avancions tous à l'aveugle, ce qui fait que certaines fonctionnalités ont dû être changées plusieurs heures après avoir été créées parce que des idées très pertinentes étaient arrivées entre-temps, ce qui fait que nous avons pris un léger retard, mais au final toutes ces idées, c’est ce qui permet à la maquette d'être, je trouve, très réussie.
+
+Pour réaliser cette maquette malgré quelques problèmes, nous, nous sommes tout d'abord mis d’accord sur le style graphique et le design que nous voulions pour la maquette. Suite à ça nous avons commencé par la page d’accueil, puis nous avons ajouté les pages “Films”, “Séries” et “Émissions”. Suite à ça, nous avons réalisé les fiches pour chaque catégorie. Après ça nous avons ajouté les fonctionnalités principales comme la recherche approximative et avancée. Une fois cela fait, nous avons ajouté les fonctionnalités secondaires comme cliquer sur le nom d’un acteur et être redirigé sur sa fiche.
+
+Nous avons ensuite réalisé le cahier des spécifications, qui a pris un peu de retard, malgré le fait qu’il contienne toutes les fonctionnalités présentes sur la maquette. Mais nous aurions aimé ajouter des numéros sur les fonctionnalités pour ensuite les expliquer de manière plus claire et professionnelle, mais cela n'a malheureusement pas pu être réalisé.
+
+Les objectifs à atteindre pour le livrable 11 ont tous été atteints malgré quelques difficultés que nous avons rencontrées, nous avons réalisé la maquette du site et son cahier des spécifications.
 
 
 ---
 
 ## Synthèse période manager : 
+
+Lors de cette période en tant que manager, j’ai pu encore une fois approfondir mes connaissances et me rendre compte de la difficulté que le rôle impose, notamment lors de périodes où nous sommes perdus sur ce qui est attendu ou lorsque nous prenons du retard.
+
+La difficulté que j’ai rencontrée durant cette période de manager a été de gérer les emplois du temps de chaque personne, vu que la situation a été compliquée : suite au blocus, nous ne savions pas quand les cours reprendraient, alors chacun prévoyait des choses au jour le jour, ce qui a fait que la communication et l’organisation entre nous n'étaient pas évidentes.
+
+Et je reste du même avis sur ma vision de la communication que j’avais déjà décrite lors de ma première synthèse. Je trouve qu’il est très difficile de voir si la direction dans laquelle nous allons est la bonne, avec le manque de cours et le manque de contact humain.
+
+Malgré ces quelques problèmes, notre équipe a tiré parti du temps qu’elle possédait pour réaliser ces différents livrables dans les temps.
 
