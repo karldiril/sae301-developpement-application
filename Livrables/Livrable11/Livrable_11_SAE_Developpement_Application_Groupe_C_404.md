@@ -24,7 +24,7 @@ Ensuite dans notre header, il y a 3 catégories disponibles “Films”, “Sér
 
 <div align="center">
 
-![Page Séries](Maquettes/Page_series.png)  
+![Page Séries](images/Page_series.png)  
 
 </div>
 
@@ -34,7 +34,7 @@ Ensuite dans notre header, il y a 3 catégories disponibles “Films”, “Sér
 
 <div align="center">
 
-![Page Films](Maquettes/Page_films.png)  
+![Page Films](images/Page_films.png)  
 
 </div>
 
@@ -44,7 +44,7 @@ Ensuite dans notre header, il y a 3 catégories disponibles “Films”, “Sér
 
 <div align="center">
 
-![Page Émissions](Maquettes/Page_emissions.png)  
+![Page Émissions](images/Page_emissions.png)  
 
 </div>
 
@@ -56,7 +56,7 @@ Lorsque l’utilisateur clique sur l’une des catégories, il atterrit sur une 
 
 <div align="center">
 
-![Fiche du film Maman, J’ai Raté L’avion !](Maquettes/Fiche_film_maman_j_ai_rate_l_avion.png)  
+![Fiche du film Maman, J’ai Raté L’avion !](images/Fiche_film_maman_j_ai_rate_l_avion.png)  
 
 </div>
 
@@ -66,7 +66,7 @@ Lorsque l’utilisateur clique sur l’une des catégories, il atterrit sur une 
 
 <div align="center">
 
-![Fiche de la série Dark](Maquettes/Fiche_serie_dark.png)  
+![Fiche de la série Dark](images/Fiche_serie_dark.png)  
 
 </div>
 
@@ -76,7 +76,7 @@ Lorsque l’utilisateur clique sur l’une des catégories, il atterrit sur une 
 
 <div align="center">
 
-![Fiche de l’émission Les 12 Coups De Midi](Maquettes/Fiche_emission_12_coups_de_midi.png)  
+![Fiche de l’émission Les 12 Coups De Midi](images/Fiche_emission_12_coups_de_midi.png)  
 
 </div>
 
@@ -92,7 +92,7 @@ Un peu plus bas, on a un aperçu de films similaires, pour que l’utilisateur i
 
 <div align="center">
 
-![Recherche approximative](Maquettes/Recherche_approximative.png)  
+![Recherche approximative](images/Recherche_approximative.png)  
 
 </div>
 
@@ -106,7 +106,7 @@ Nous pouvons par exemple interagir avec nos recherches récentes ou nos suggesti
 
 <div align="center">
 
-![Page de résultats pour la recherche Dune](Maquettes/Recherche_dune.png)  
+![Page de résultats pour la recherche Dune](images/Recherche_dune.png)  
 
 </div>
 
@@ -129,7 +129,7 @@ Chaque ligne de résultat présente ensuite les informations essentielles de l�
 
 <div align="center">
 
-![Fiche du film Dune : Première Partie](Maquettes/Fiche_film_dune.png)  
+![Fiche du film Dune : Première Partie](images/Fiche_film_dune.png)  
 
 </div>
 
@@ -141,7 +141,7 @@ Parmi toutes ces données, certaines sont cliquables et redirigent vers d’autr
 
 <div align="center">
 
-![Fiche de l’acteur Timothée Chalamet](Maquettes/Fiche_acteur_timothee_chalamet.png)  
+![Fiche de l’acteur Timothée Chalamet](images/Fiche_acteur_timothee_chalamet.png)  
 
 </div>
 
@@ -155,7 +155,7 @@ Cette page présente pour l’instant sa biographie et les films principaux dans
 
 <div align="center">
 
-![Recherche avancée par critères](Maquettes/Recherche_avancee_criteres.png)  
+![Recherche avancée par critères](images/Recherche_avancee_criteres.png)  
 
 </div>
 
@@ -167,7 +167,7 @@ Le bouton “Recherche avancée” permet d’effectuer deux types de recherche,
 
 <div align="center">
 
-![Recherche avancée par collaboration](Maquettes/Recherche_avancee_collaboration.png)  
+![Recherche avancée par collaboration](images/Recherche_avancee_collaboration.png)  
 
 </div>
 
@@ -183,7 +183,7 @@ Si nous prenons les noms des acteurs et des films qui servent d’exemple, les p
 
 <div align="center">
 
-![Résultats communs pour Ewan McGregor et Natalie Portman](Maquettes/Recherche_commun_mcgregor_portman.png)  
+![Résultats communs pour Ewan McGregor et Natalie Portman](images/Recherche_commun_mcgregor_portman.png)  
 
 </div>
 
@@ -193,6 +193,6 @@ Si nous prenons les noms des acteurs et des films qui servent d’exemple, les p
 
 <div align="center">
 
-![Résultats communs pour The Dark Knight et Interstellar](Maquettes/Recherche_commun_dark_knight_interstellar.png)  
+![Résultats communs pour The Dark Knight et Interstellar](images/Recherche_commun_dark_knight_interstellar.png)  
 
 </div>
