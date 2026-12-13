@@ -102,6 +102,6 @@ Création de l'algorithme pour trouver des films ou personnes en commun et réda
 
 ### Individuel :  
 
-Création de différentes pages sur la maquette (Série, recherche avancée, …), connexion entre les différentes pages ainsi que la création de l'interface de la barre de recherche et mise en forme du cahier des spécifications
+Création de différentes pages sur la maquette (Série, recherche avancée, …), connexion entre les différentes pages ainsi que la création de l'interface de la barre de recherche et mise en forme du cahier des spécifications et finalisation du rapport manager.
 
 
