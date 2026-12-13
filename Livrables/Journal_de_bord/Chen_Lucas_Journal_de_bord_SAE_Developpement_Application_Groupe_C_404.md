@@ -64,7 +64,7 @@ Explication de l'algorithme de recherche approximative, et création du code de 
 
 Relecture et réécriture du livrable 10.
 
-## 10-Livrable 10 (7/9/11 Decembre 2026) :  
+## 11-Livrable 11 (11/12/13 Decembre 2026) :  
 
 ### Individuel :  
 
