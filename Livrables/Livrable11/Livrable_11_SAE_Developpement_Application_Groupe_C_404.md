@@ -1,5 +1,10 @@
 # Livrable 11 : Cahier des Spécifications
 
+Lien du google drive pour télécharger la maquette (Penpot) : 
+
+https://drive.google.com/drive/folders/1Pc3bREDWeF887FppjGwJJ2SM1c6WczPV?usp=sharing
+
+
 Ce livrable constitue le cahier des spécifications fonctionnelles et graphiques de notre application. Il a pour objectif de réunir l’ensemble des fonctionnalités et du design de notre application en les associant directement aux maquettes de l’interface utilisateur.
 
 Tout d’abord, nous avons notre page d’accueil, elle constitue le point d’entrée de l’utilisateur. Elle permet de à l’utilisateur de visualiser les informations clés et d'accéder rapidement aux fonctionnalités principales.
