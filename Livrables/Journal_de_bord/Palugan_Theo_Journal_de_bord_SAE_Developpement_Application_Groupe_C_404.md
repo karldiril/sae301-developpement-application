@@ -98,3 +98,10 @@ Test de toutes les versions des différents scripts et vérification de leur com
 
 Création de l'algorithme pour trouver des films ou personnes en commun et rédaction de la partie 2 du rapport pour le livrable 10, j'ai également ajouté des informations à mon journal de bord et j'ai fait le markdown du livrable 10 sur GitHub.
 
+## 14-Livrables 11 (12-13 Décembre 2026) :  
+
+### Individuel :  
+
+Création de différentes pages sur la maquette (Série, recherche avancée, …), connexion entre les différentes pages ainsi que la création de l'interface de la barre de recherche et mise en forme du cahier des spécifications
+
+
