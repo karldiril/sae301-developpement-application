@@ -10,7 +10,7 @@ Tout d’abord, nous avons notre page d’accueil, elle constitue le point d’e
 
 <div align="center">
 
-![Page d’accueil](Maquettes/Page_accueil.png)  
+![Page d’accueil](images/Page_accueil.png)  
 
 </div>
 
